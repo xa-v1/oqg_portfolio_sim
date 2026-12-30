@@ -8,11 +8,11 @@
   "capital_base": 100000.0,
   "stats": {
     "net_return_pct": 0.9924,
-    "sharpe_like": 1.3069,
+    "sharpe_like": 1.2964,
     "max_drawdown_dollars": -722.56,
     "max_drawdown_pct": -0.7226,
-    "win_rate": 0.1613,
-    "days_tracked": 62
+    "win_rate": 0.1587,
+    "days_tracked": 63
   },
   "equity_curve": [
     {
@@ -505,6 +505,14 @@
     },
     {
       "date": "2026-12-29",
+      "gross_pnl": 0.0,
+      "net_pnl": 0.0,
+      "cum_net_pnl": 992.3799999999862,
+      "capital_base": 100000.0,
+      "margin_used": 0.0
+    },
+    {
+      "date": "2026-12-30",
       "gross_pnl": 0.0,
       "net_pnl": 0.0,
       "cum_net_pnl": 992.3799999999862,
